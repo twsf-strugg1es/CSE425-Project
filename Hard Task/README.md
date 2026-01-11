@@ -53,9 +53,9 @@ Hard Task/
 
 To obtain the **MERGE Bimodal Complete** dataset:
 
-1. **Download the dataset** from one of these sources:
-   - [MERGE Dataset Official Page](https://github.com/MTG/MERGE) (if available)
-   - Use the original MERGE Bimodal Complete dataset provided for the course
+1. **Download the dataset** from these sources:
+   - [MERGE Dataset Official Page](https://zenodo.org/records/13939205)
+   - 
 
 2. **Expected dataset structure**:
    ```
