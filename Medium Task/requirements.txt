@@ -1,0 +1,15 @@
+torch
+torchvision
+torchaudio
+librosa
+numpy
+pandas
+scikit-learn
+sentence-transformers
+umap-learn
+matplotlib
+seaborn
+tqdm
+ipykernel
+notebook
+PyPDF2
