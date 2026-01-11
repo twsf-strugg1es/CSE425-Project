@@ -1,0 +1,3 @@
+Method,Silhouette Score,Calinski-Harabasz Index,Davies-Bouldin Index,Number of Clusters,Number of Samples
+VAE + K-Means,0.217129647731781,742.1328813521242,1.1616030502098256,8,2742
+PCA + K-Means,0.12946394085884094,398.5322173654497,1.8177757760878472,8,2742

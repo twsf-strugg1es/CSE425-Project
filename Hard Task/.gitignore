@@ -1,0 +1,66 @@
+# Dataset files (too large for GitHub)
+data/
+*.mp3
+*.wav
+*.flac
+*.csv
+
+# Submission files (not for public repo)
+SUBMISSION_CHECKLIST.md
+PROJECT_STRUCTURE.md
+REPORT_ANSWERS.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# PyTorch model weights (too large for GitHub)
+*.pt
+*.pth
+results/checkpoints/
+models/*.pth
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Results (optional - uncomment if you want to exclude generated results)
+# results/
+# *.png
+# *.jpg
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
